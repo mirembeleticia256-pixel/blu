@@ -1,0 +1,99 @@
+
+
+.hero{
+    
+    padding: 90px;
+    background-color: rgb(90, 89, 89);
+    border-radius: 70px;
+    
+
+}
+.head{
+    text-align: end;
+    text-decoration: none;
+}
+
+.about{
+    font-size: 20px;
+    margin: 30px;
+    text-align: center;
+    background-color: rgb(186, 216, 218);
+    border-radius: 30px;
+    padding: 20px;
+
+}
+
+  nav a {
+    text-decoration: none;
+    padding: 20px;
+    color: aliceblue;
+  }  
+
+
+.academic{
+    padding: 30px;
+    text-align: center;
+    margin: 10px;
+}
+.cards{
+    display: flex;
+    justify-content: space-around;
+
+    
+    border-radius: 30px;
+}
+.card{
+    border: 2px solid gray;
+    padding: 30px;
+    width: 50%;
+    text-align: center;
+    margin: 20px;
+    border-radius: 40px;
+    
+}
+.gall{
+    display: flex; 
+    justify-content: center;
+    margin: 10px;
+ 
+}
+.form{
+    display: flex; 
+    flex-direction: column;
+    
+}
+.input textarea{
+    margin: 20px;
+    padding: 10px;
+    border: 1px solid gray;
+    width: 40%;
+    
+}
+button{
+    padding: 20px;
+    background: rgb(3, 3, 182);
+    color: white;
+    border-radius: 40px;
+}
+footer{
+    text-align: center;
+    background: rgb(226, 216, 216);
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.academic :hover{
+    background-color:black;
+    color: white;
+    transition: 0.8s;
+    transform: translateY(-8px);
+}
+button:hover{
+    background-color:black;
+    color: white;
+    transition: 0.8s;
+    transform: translateY(-9px);
+}
+.contact{
+    text-align: center;
+}
